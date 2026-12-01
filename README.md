@@ -1,19 +1,11 @@
-# 📝 Linux Task Manager (Bash Project)
+Linux Task Manager using Bash Shell Scripting
 
-## 📌 Description
-This is a simple task manager built using Bash scripting in Linux.  
-It allows users to add and view tasks from the terminal.
+Files:
+- task.sh: Updated Bash implementation with Add, View, Delete and Exit.
+- Linux_Task_Manager_Project_Report.pdf: Detailed technical report.
 
-## ⚙️ Features
-- Add new tasks
-- View all tasks
-- Menu-driven interface
+Run on Linux:
+  chmod +x task.sh
+  ./task.sh
 
-## 🛠️ Technologies Used
-- Bash Scripting
-- Linux Commands
-
-## ▶️ How to Run
-```bash
-chmod +x task.sh
-./task.sh
+The script stores tasks in tasks.txt in the current working directory.
